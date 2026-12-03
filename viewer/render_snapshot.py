@@ -76,4 +76,7 @@ def capture_simulation_snapshot(output_path: str = "simulation_corridor_view.png
 
 
 if __name__ == "__main__":
-    capture_simulation_snapshot("/Users/ghulamqadir/.gemini/antigravity-ide/brain/318ecb41-2c81-4b0e-883b-09806a78f763/simulation_corridor_view.png")
+    import sys
+
+    output = sys.argv[1] if len(sys.argv) > 1 else "simulation_corridor_view.png"
+    capture_simulation_snapshot(output)

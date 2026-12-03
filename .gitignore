@@ -27,3 +27,11 @@ htmlcov/
 # Logs & Temporary Scratch
 *.log
 scratch/__pycache__/
+
+# ROS 2 / colcon & Python packaging artifacts
+build/
+install/
+log/
+dist/
+.eggs/
+*.egg-info/
